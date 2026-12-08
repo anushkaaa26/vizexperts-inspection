@@ -1,0 +1,101 @@
+{
+  "generated_at_utc": "2026-12-08T18:34:45.302582+00:00",
+  "data_root": "data",
+  "samples_processed": 5,
+  "overview_grid_png": "outputs/overview_grid.png",
+  "results": [
+    {
+      "sample_id": "root__BG_00",
+      "alignment_method": "AFFINE_ECC",
+      "alignment_status": "FALLBACK_ECC",
+      "alignment_confidence": 0.721180385846633,
+      "present_count": 14,
+      "absent_count": 0,
+      "absent_parts": [],
+      "visualization_png": "outputs/root__BG_00_inspection.png",
+      "audit_json": "outputs/root__BG_00_report.json"
+    },
+    {
+      "sample_id": "root__BG_00_TestImage",
+      "alignment_method": "AFFINE_ECC",
+      "alignment_status": "FALLBACK_ECC",
+      "alignment_confidence": 0.7155658971388476,
+      "present_count": 12,
+      "absent_count": 2,
+      "absent_parts": [
+        {
+          "stencil_value": 10,
+          "name": "large_washer_1",
+          "confidence": 0.999,
+          "presence_score": 0.0,
+          "reason": "flat_paint_or_scribble_occlusion"
+        },
+        {
+          "stencil_value": 24,
+          "name": "hex nut style 1 gradeab_iso-7_BRep_1.021",
+          "confidence": 0.9776,
+          "presence_score": 0.0259,
+          "reason": "flat_paint_or_scribble_occlusion"
+        }
+      ],
+      "visualization_png": "outputs/root__BG_00_TestImage_inspection.png",
+      "audit_json": "outputs/root__BG_00_TestImage_report.json"
+    },
+    {
+      "sample_id": "root__BG_00_TestImage2",
+      "alignment_method": "AFFINE_ECC",
+      "alignment_status": "FALLBACK_ECC",
+      "alignment_confidence": 0.718044022356599,
+      "present_count": 14,
+      "absent_count": 0,
+      "absent_parts": [],
+      "visualization_png": "outputs/root__BG_00_TestImage2_inspection.png",
+      "audit_json": "outputs/root__BG_00_TestImage2_report.json"
+    },
+    {
+      "sample_id": "root__BG_00_TestImage3",
+      "alignment_method": "AFFINE_ECC",
+      "alignment_status": "FALLBACK_ECC",
+      "alignment_confidence": 0.7220146726080394,
+      "present_count": 13,
+      "absent_count": 1,
+      "absent_parts": [
+        {
+          "stencil_value": 25,
+          "name": "hex nut style 1 gradeab_iso-7_BRep_1.017",
+          "confidence": 0.6459,
+          "presence_score": 0.4092,
+          "reason": "flat_paint_or_scribble_occlusion"
+        }
+      ],
+      "visualization_png": "outputs/root__BG_00_TestImage3_inspection.png",
+      "audit_json": "outputs/root__BG_00_TestImage3_report.json"
+    },
+    {
+      "sample_id": "TestCase2__BG_00",
+      "alignment_method": "AFFINE_ECC",
+      "alignment_status": "FALLBACK_ECC",
+      "alignment_confidence": 0.8248554087913254,
+      "present_count": 6,
+      "absent_count": 2,
+      "absent_parts": [
+        {
+          "stencil_value": 30,
+          "name": "Bolts_M8_2",
+          "confidence": 0.634,
+          "presence_score": 0.4229,
+          "reason": "low_structural_presence_score"
+        },
+        {
+          "stencil_value": 31,
+          "name": "Bolts_M8_1",
+          "confidence": 0.648,
+          "presence_score": 0.4067,
+          "reason": "low_structural_presence_score"
+        }
+      ],
+      "visualization_png": "outputs/TestCase2__BG_00_inspection.png",
+      "audit_json": "outputs/TestCase2__BG_00_report.json"
+    }
+  ]
+}

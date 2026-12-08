@@ -1,0 +1,666 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at_utc": "2026-12-08T18:34:44.521483+00:00",
+  "sample_id": "TestCase2__BG_00",
+  "set_name": "TestCase2",
+  "inputs": {
+    "cad_path": "data/TestCase2/FG_00.png",
+    "mask_path": "data/TestCase2/Mask_00_00.bmp",
+    "metadata_path": "data/TestCase2/0000.json",
+    "test_image_path": "data/TestCase2/BG_00.png",
+    "baseline_image_path": null
+  },
+  "outputs": {
+    "visualization_png": "outputs/TestCase2__BG_00_inspection.png",
+    "audit_json": "outputs/TestCase2__BG_00_report.json"
+  },
+  "alignment": {
+    "method": "AFFINE_ECC",
+    "status": "FALLBACK_ECC",
+    "confidence": 0.8248554087913254,
+    "inliers": 0,
+    "total_matches": 24,
+    "inlier_ratio": 0.0,
+    "ecc_correlation": 0.7305467827558851,
+    "warp_matrix": [
+      [
+        1.010677520430929,
+        -0.0066150542164768724,
+        -8.413972792108865
+      ],
+      [
+        0.005643961499618354,
+        1.0093911661283792,
+        -19.86529669365153
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "rejection_reasons": [
+      "SIFT_H_rejected:[low_inliers(4<18),low_inlier_ratio(0.17<0.22),det_out_of_bounds(0.133),excessive_perspective(0.897),non_convex_projected_quad]",
+      "ORB_H_rejected:[low_inliers(3<18),negative_or_zero_det(-1.446),anisotropic_shear(57.50>3.50),excessive_perspective(38.178),non_convex_projected_quad]",
+      "AFFINE_FEATURE_rejected:[affine_negative_det(-0.220),affine_low_inliers(3),affine_low_ratio(0.12)]"
+    ]
+  },
+  "baseline_alignment": null,
+  "summary": {
+    "total_parts_in_metadata": 32,
+    "visible_parts_inspected": 8,
+    "present_count": 6,
+    "absent_count": 2,
+    "occluded_or_subpixel_count": 24,
+    "absent_parts": [
+      {
+        "stencil_value": 30,
+        "name": "Bolts_M8_2",
+        "confidence": 0.634,
+        "presence_score": 0.4229,
+        "reason": "low_structural_presence_score"
+      },
+      {
+        "stencil_value": 31,
+        "name": "Bolts_M8_1",
+        "confidence": 0.648,
+        "presence_score": 0.4067,
+        "reason": "low_structural_presence_score"
+      }
+    ]
+  },
+  "parts": [
+    {
+      "stencil_value": 1,
+      "name": "Side cover 2",
+      "status": "OCCLUDED",
+      "confidence": 1.0,
+      "presence_score": 0.0,
+      "raw_mask_pixels": 0,
+      "clean_mask_pixels": 0,
+      "centroid_xy": null,
+      "bbox_xyxy": null,
+      "is_large_panel": false,
+      "metrics": {},
+      "reason": "occluded_or_subpixel_seam"
+    },
+    {
+      "stencil_value": 2,
+      "name": "Side cover-1",
+      "status": "PRESENT",
+      "confidence": 0.6504,
+      "presence_score": 0.6271,
+      "raw_mask_pixels": 543870,
+      "clean_mask_pixels": 543868,
+      "centroid_xy": [
+        1470.6,
+        968.4
+      ],
+      "bbox_xyxy": [
+        1038,
+        622,
+        1914,
+        1319
+      ],
+      "is_large_panel": true,
+      "metrics": {
+        "cad_edge_recall": 0.6332,
+        "boundary_edge_recall": 0.6994,
+        "structural_edge_score": 0.663,
+        "cad_grad_corr": 0.4289,
+        "core_std": 9.36,
+        "core_dyn_range": 16.0,
+        "core_grad_mean": 5.35,
+        "flat_mode_frac": 0.4053,
+        "core_contrast_score": 0.1671
+      },
+      "reason": "verified_present"
+    },
+    {
+      "stencil_value": 3,
+      "name": "Large_washer-2",
+      "status": "OCCLUDED",
+      "confidence": 1.0,
+      "presence_score": 0.0,
+      "raw_mask_pixels": 0,
+      "clean_mask_pixels": 0,
+      "centroid_xy": null,
+      "bbox_xyxy": null,
+      "is_large_panel": false,
+      "metrics": {},
+      "reason": "occluded_or_subpixel_seam"
+    },
+    {
+      "stencil_value": 4,
+      "name": "Large_washer-3",
+      "status": "OCCLUDED",
+      "confidence": 1.0,
+      "presence_score": 0.0,
+      "raw_mask_pixels": 40,
+      "clean_mask_pixels": 0,
+      "centroid_xy": null,
+      "bbox_xyxy": null,
+      "is_large_panel": false,
+      "metrics": {},
+      "reason": "occluded_or_subpixel_seam"
+    },
+    {
+      "stencil_value": 5,
+      "name": "Large_washer-4",
+      "status": "OCCLUDED",
+      "confidence": 1.0,
+      "presence_score": 0.0,
+      "raw_mask_pixels": 37,
+      "clean_mask_pixels": 0,
+      "centroid_xy": null,
+      "bbox_xyxy": null,
+      "is_large_panel": false,
+      "metrics": {},
+      "reason": "occluded_or_subpixel_seam"
+    },
+    {
+      "stencil_value": 6,
+      "name": "Large_washer-5",
+      "status": "OCCLUDED",
+      "confidence": 1.0,
+      "presence_score": 0.0,
+      "raw_mask_pixels": 0,
+      "clean_mask_pixels": 0,
+      "centroid_xy": null,
+      "bbox_xyxy": null,
+      "is_large_panel": false,
+      "metrics": {},
+      "reason": "occluded_or_subpixel_seam"
+    },
+    {
+      "stencil_value": 7,
+      "name": "Large_washer-1",
+      "status": "OCCLUDED",
+      "confidence": 1.0,
+      "presence_score": 0.0,
+      "raw_mask_pixels": 58,
+      "clean_mask_pixels": 0,
+      "centroid_xy": null,
+      "bbox_xyxy": null,
+      "is_large_panel": false,
+      "metrics": {},
+      "reason": "occluded_or_subpixel_seam"
+    },
+    {
+      "stencil_value": 8,
+      "name": "Small_Washer_2",
+      "status": "OCCLUDED",
+      "confidence": 1.0,
+      "presence_score": 0.0,
+      "raw_mask_pixels": 1513,
+      "clean_mask_pixels": 0,
+      "centroid_xy": null,
+      "bbox_xyxy": null,
+      "is_large_panel": false,
+      "metrics": {},
+      "reason": "occluded_or_subpixel_seam"
+    },
+    {
+      "stencil_value": 9,
+      "name": "Small_Washer_1",
+      "status": "OCCLUDED",
+      "confidence": 1.0,
+      "presence_score": 0.0,
+      "raw_mask_pixels": 1000,
+      "clean_mask_pixels": 0,
+      "centroid_xy": null,
+      "bbox_xyxy": null,
+      "is_large_panel": false,
+      "metrics": {},
+      "reason": "occluded_or_subpixel_seam"
+    },
+    {
+      "stencil_value": 10,
+      "name": "Nuts_M10_5",
+      "status": "OCCLUDED",
+      "confidence": 1.0,
+      "presence_score": 0.0,
+      "raw_mask_pixels": 0,
+      "clean_mask_pixels": 0,
+      "centroid_xy": null,
+      "bbox_xyxy": null,
+      "is_large_panel": false,
+      "metrics": {},
+      "reason": "occluded_or_subpixel_seam"
+    },
+    {
+      "stencil_value": 11,
+      "name": "Nuts_M10_4",
+      "status": "OCCLUDED",
+      "confidence": 1.0,
+      "presence_score": 0.0,
+      "raw_mask_pixels": 24,
+      "clean_mask_pixels": 0,
+      "centroid_xy": null,
+      "bbox_xyxy": null,
+      "is_large_panel": false,
+      "metrics": {},
+      "reason": "occluded_or_subpixel_seam"
+    },
+    {
+      "stencil_value": 12,
+      "name": "Nuts_M10_3",
+      "status": "OCCLUDED",
+      "confidence": 1.0,
+      "presence_score": 0.0,
+      "raw_mask_pixels": 0,
+      "clean_mask_pixels": 0,
+      "centroid_xy": null,
+      "bbox_xyxy": null,
+      "is_large_panel": false,
+      "metrics": {},
+      "reason": "occluded_or_subpixel_seam"
+    },
+    {
+      "stencil_value": 13,
+      "name": "Nuts_M10_2",
+      "status": "OCCLUDED",
+      "confidence": 1.0,
+      "presence_score": 0.0,
+      "raw_mask_pixels": 0,
+      "clean_mask_pixels": 0,
+      "centroid_xy": null,
+      "bbox_xyxy": null,
+      "is_large_panel": false,
+      "metrics": {},
+      "reason": "occluded_or_subpixel_seam"
+    },
+    {
+      "stencil_value": 14,
+      "name": "Nuts_M10_1",
+      "status": "OCCLUDED",
+      "confidence": 1.0,
+      "presence_score": 0.0,
+      "raw_mask_pixels": 60,
+      "clean_mask_pixels": 0,
+      "centroid_xy": null,
+      "bbox_xyxy": null,
+      "is_large_panel": false,
+      "metrics": {},
+      "reason": "occluded_or_subpixel_seam"
+    },
+    {
+      "stencil_value": 15,
+      "name": "Bolts_M10_5",
+      "status": "PRESENT",
+      "confidence": 0.8384,
+      "presence_score": 0.8277,
+      "raw_mask_pixels": 4292,
+      "clean_mask_pixels": 4079,
+      "centroid_xy": [
+        566.6,
+        1403.3
+      ],
+      "bbox_xyxy": [
+        548,
+        1332,
+        584,
+        1467
+      ],
+      "is_large_panel": false,
+      "metrics": {
+        "cad_edge_recall": 0.8678,
+        "boundary_edge_recall": 0.9391,
+        "structural_edge_score": 0.8999,
+        "cad_grad_corr": 0.0,
+        "core_std": 50.19,
+        "core_dyn_range": 169.0,
+        "core_grad_mean": 21.76,
+        "flat_mode_frac": 0.2018,
+        "core_contrast_score": 0.9421
+      },
+      "reason": "verified_present"
+    },
+    {
+      "stencil_value": 16,
+      "name": "Bolts_M10_4",
+      "status": "OCCLUDED",
+      "confidence": 1.0,
+      "presence_score": 0.0,
+      "raw_mask_pixels": 1746,
+      "clean_mask_pixels": 0,
+      "centroid_xy": null,
+      "bbox_xyxy": null,
+      "is_large_panel": false,
+      "metrics": {},
+      "reason": "occluded_or_subpixel_seam"
+    },
+    {
+      "stencil_value": 17,
+      "name": "Bolts_M10_3",
+      "status": "OCCLUDED",
+      "confidence": 1.0,
+      "presence_score": 0.0,
+      "raw_mask_pixels": 787,
+      "clean_mask_pixels": 0,
+      "centroid_xy": null,
+      "bbox_xyxy": null,
+      "is_large_panel": false,
+      "metrics": {},
+      "reason": "occluded_or_subpixel_seam"
+    },
+    {
+      "stencil_value": 18,
+      "name": "Bolts_M10_2",
+      "status": "OCCLUDED",
+      "confidence": 1.0,
+      "presence_score": 0.0,
+      "raw_mask_pixels": 0,
+      "clean_mask_pixels": 0,
+      "centroid_xy": null,
+      "bbox_xyxy": null,
+      "is_large_panel": false,
+      "metrics": {},
+      "reason": "occluded_or_subpixel_seam"
+    },
+    {
+      "stencil_value": 19,
+      "name": "Bolts_M10_1",
+      "status": "PRESENT",
+      "confidence": 0.7886,
+      "presence_score": 0.7745,
+      "raw_mask_pixels": 4752,
+      "clean_mask_pixels": 4714,
+      "centroid_xy": [
+        525.3,
+        484.2
+      ],
+      "bbox_xyxy": [
+        505,
+        413,
+        545,
+        558
+      ],
+      "is_large_panel": false,
+      "metrics": {
+        "cad_edge_recall": 0.7385,
+        "boundary_edge_recall": 0.6864,
+        "structural_edge_score": 0.7385,
+        "cad_grad_corr": 0.0,
+        "core_std": 50.95,
+        "core_dyn_range": 130.0,
+        "core_grad_mean": 46.57,
+        "flat_mode_frac": 0.0209,
+        "core_contrast_score": 1.0
+      },
+      "reason": "verified_present"
+    },
+    {
+      "stencil_value": 20,
+      "name": "Nuts_M8_6",
+      "status": "OCCLUDED",
+      "confidence": 1.0,
+      "presence_score": 0.0,
+      "raw_mask_pixels": 0,
+      "clean_mask_pixels": 0,
+      "centroid_xy": null,
+      "bbox_xyxy": null,
+      "is_large_panel": false,
+      "metrics": {},
+      "reason": "occluded_or_subpixel_seam"
+    },
+    {
+      "stencil_value": 21,
+      "name": "Nuts_M8_5",
+      "status": "OCCLUDED",
+      "confidence": 1.0,
+      "presence_score": 0.0,
+      "raw_mask_pixels": 66,
+      "clean_mask_pixels": 0,
+      "centroid_xy": null,
+      "bbox_xyxy": null,
+      "is_large_panel": false,
+      "metrics": {},
+      "reason": "occluded_or_subpixel_seam"
+    },
+    {
+      "stencil_value": 22,
+      "name": "Nuts_M8_4",
+      "status": "OCCLUDED",
+      "confidence": 1.0,
+      "presence_score": 0.0,
+      "raw_mask_pixels": 122,
+      "clean_mask_pixels": 0,
+      "centroid_xy": null,
+      "bbox_xyxy": null,
+      "is_large_panel": false,
+      "metrics": {},
+      "reason": "occluded_or_subpixel_seam"
+    },
+    {
+      "stencil_value": 23,
+      "name": "Nuts_M8_3",
+      "status": "OCCLUDED",
+      "confidence": 1.0,
+      "presence_score": 0.0,
+      "raw_mask_pixels": 129,
+      "clean_mask_pixels": 0,
+      "centroid_xy": null,
+      "bbox_xyxy": null,
+      "is_large_panel": false,
+      "metrics": {},
+      "reason": "occluded_or_subpixel_seam"
+    },
+    {
+      "stencil_value": 24,
+      "name": "Nuts_M8_2",
+      "status": "OCCLUDED",
+      "confidence": 1.0,
+      "presence_score": 0.0,
+      "raw_mask_pixels": 2267,
+      "clean_mask_pixels": 0,
+      "centroid_xy": null,
+      "bbox_xyxy": null,
+      "is_large_panel": false,
+      "metrics": {},
+      "reason": "occluded_or_subpixel_seam"
+    },
+    {
+      "stencil_value": 25,
+      "name": "Nuts_M8_1",
+      "status": "OCCLUDED",
+      "confidence": 1.0,
+      "presence_score": 0.0,
+      "raw_mask_pixels": 30,
+      "clean_mask_pixels": 0,
+      "centroid_xy": null,
+      "bbox_xyxy": null,
+      "is_large_panel": false,
+      "metrics": {},
+      "reason": "occluded_or_subpixel_seam"
+    },
+    {
+      "stencil_value": 26,
+      "name": "Bolts_M8_6",
+      "status": "OCCLUDED",
+      "confidence": 1.0,
+      "presence_score": 0.0,
+      "raw_mask_pixels": 0,
+      "clean_mask_pixels": 0,
+      "centroid_xy": null,
+      "bbox_xyxy": null,
+      "is_large_panel": false,
+      "metrics": {},
+      "reason": "occluded_or_subpixel_seam"
+    },
+    {
+      "stencil_value": 27,
+      "name": "Bolts_M8_5",
+      "status": "OCCLUDED",
+      "confidence": 1.0,
+      "presence_score": 0.0,
+      "raw_mask_pixels": 0,
+      "clean_mask_pixels": 0,
+      "centroid_xy": null,
+      "bbox_xyxy": null,
+      "is_large_panel": false,
+      "metrics": {},
+      "reason": "occluded_or_subpixel_seam"
+    },
+    {
+      "stencil_value": 28,
+      "name": "Bolts_M8_4",
+      "status": "PRESENT",
+      "confidence": 0.878,
+      "presence_score": 0.8699,
+      "raw_mask_pixels": 11937,
+      "clean_mask_pixels": 11897,
+      "centroid_xy": [
+        1137.7,
+        1234.1
+      ],
+      "bbox_xyxy": [
+        1080,
+        1168,
+        1195,
+        1300
+      ],
+      "is_large_panel": false,
+      "metrics": {
+        "cad_edge_recall": 0.9658,
+        "boundary_edge_recall": 0.9689,
+        "structural_edge_score": 0.9672,
+        "cad_grad_corr": 0.0,
+        "core_std": 26.57,
+        "core_dyn_range": 89.0,
+        "core_grad_mean": 47.3,
+        "flat_mode_frac": 0.3299,
+        "core_contrast_score": 0.9658
+      },
+      "reason": "verified_present"
+    },
+    {
+      "stencil_value": 29,
+      "name": "Bolts_M8_3",
+      "status": "PRESENT",
+      "confidence": 0.8598,
+      "presence_score": 0.8505,
+      "raw_mask_pixels": 11617,
+      "clean_mask_pixels": 11580,
+      "centroid_xy": [
+        1811.8,
+        1229.2
+      ],
+      "bbox_xyxy": [
+        1753,
+        1164,
+        1871,
+        1294
+      ],
+      "is_large_panel": false,
+      "metrics": {
+        "cad_edge_recall": 0.9204,
+        "boundary_edge_recall": 0.8771,
+        "structural_edge_score": 0.9204,
+        "cad_grad_corr": 0.0,
+        "core_std": 30.65,
+        "core_dyn_range": 102.0,
+        "core_grad_mean": 41.79,
+        "flat_mode_frac": 0.313,
+        "core_contrast_score": 0.973
+      },
+      "reason": "verified_present"
+    },
+    {
+      "stencil_value": 30,
+      "name": "Bolts_M8_2",
+      "status": "ABSENT",
+      "confidence": 0.634,
+      "presence_score": 0.4229,
+      "raw_mask_pixels": 12172,
+      "clean_mask_pixels": 12170,
+      "centroid_xy": [
+        1132.1,
+        718.3
+      ],
+      "bbox_xyxy": [
+        1073,
+        651,
+        1192,
+        785
+      ],
+      "is_large_panel": false,
+      "metrics": {
+        "cad_edge_recall": 0.4367,
+        "boundary_edge_recall": 0.5091,
+        "structural_edge_score": 0.4692,
+        "cad_grad_corr": 0.0,
+        "core_std": 10.92,
+        "core_dyn_range": 31.0,
+        "core_grad_mean": 20.64,
+        "flat_mode_frac": 0.3818,
+        "core_contrast_score": 0.4706
+      },
+      "reason": "low_structural_presence_score"
+    },
+    {
+      "stencil_value": 31,
+      "name": "Bolts_M8_1",
+      "status": "ABSENT",
+      "confidence": 0.648,
+      "presence_score": 0.4067,
+      "raw_mask_pixels": 12333,
+      "clean_mask_pixels": 12331,
+      "centroid_xy": [
+        1827.6,
+        724.8
+      ],
+      "bbox_xyxy": [
+        1767,
+        659,
+        1888,
+        791
+      ],
+      "is_large_panel": false,
+      "metrics": {
+        "cad_edge_recall": 0.2594,
+        "boundary_edge_recall": 0.169,
+        "structural_edge_score": 0.2594,
+        "cad_grad_corr": 0.0,
+        "core_std": 14.54,
+        "core_dyn_range": 43.3,
+        "core_grad_mean": 22.82,
+        "flat_mode_frac": 0.1176,
+        "core_contrast_score": 0.672
+      },
+      "reason": "low_structural_presence_score"
+    },
+    {
+      "stencil_value": 32,
+      "name": "Box",
+      "status": "PRESENT",
+      "confidence": 0.854,
+      "presence_score": 0.8443,
+      "raw_mask_pixels": 1683406,
+      "clean_mask_pixels": 1683405,
+      "centroid_xy": [
+        1429.0,
+        934.6
+      ],
+      "bbox_xyxy": [
+        535,
+        288,
+        2371,
+        1610
+      ],
+      "is_large_panel": true,
+      "metrics": {
+        "cad_edge_recall": 0.7985,
+        "boundary_edge_recall": 0.9406,
+        "structural_edge_score": 0.8624,
+        "cad_grad_corr": 0.6542,
+        "core_std": 12.5,
+        "core_dyn_range": 39.0,
+        "core_grad_mean": 6.04,
+        "flat_mode_frac": 0.2339,
+        "core_contrast_score": 0.3878
+      },
+      "reason": "verified_present"
+    }
+  ]
+}
